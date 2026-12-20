@@ -4,7 +4,7 @@ An end-to-end Data Engineering project that collects weather data from 24 Tunisi
 
 ## Project Architecture
 
-Open-Meteo API → Python Ingestion → PostgreSQL → dbt → Apache Airflow → Power BI
+**Open-Meteo API → Python Ingestion → PostgreSQL → dbt → Apache Airflow → Power BI**
 
 ## Technologies
 
@@ -12,7 +12,7 @@ Open-Meteo API → Python Ingestion → PostgreSQL → dbt → Apache Airflow �
 - **Open-Meteo API** — Weather data source
 - **PostgreSQL** — Data storage
 - **Docker** — Database containerization
-- **dbt Core** — Data transformation and quality tests
+- **dbt Core** — Data transformation and data quality testing
 - **Apache Airflow** — Workflow orchestration
 - **Power BI** — Data visualization
 
@@ -45,17 +45,23 @@ tunisia-weather-data-engineering/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/hamdaouinouha/tunisia-weather-data-engineering.git
 cd tunisia-weather-data-engineering
 ```
 
 ### 2. Configure environment variables
 
-Create a `.env` file based on `.env.example` and configure your local database credentials.
+Create a `.env` file by copying `.env.example`:
 
-Never publish your `.env` file or database credentials.
+```powershell
+Copy-Item .env.example .env
+```
 
-### 3. Install dependencies
+Update the environment variables in `.env` with your local database configuration.
+
+**Important:** Never commit or publish your `.env` file or database credentials.
+
+### 3. Install Python dependencies
 
 ```powershell
 python -m venv .venv
@@ -63,7 +69,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### 4. Start PostgreSQL
+### 4. Start PostgreSQL with Docker
 
 ```powershell
 docker compose up -d
@@ -77,6 +83,8 @@ python ingestion/fetch_weather.py
 
 ### 6. Run dbt transformations
 
+Configure your dbt profile using your local PostgreSQL credentials, then run:
+
 ```powershell
 cd dbt/weather_dbt
 dbt build
@@ -84,11 +92,11 @@ dbt build
 
 ## Data Quality
 
-The project includes SQL tests to check weather data quality and uniqueness.
+The project includes SQL tests to validate weather data quality and ensure data uniqueness.
 
 ## Author
 
-Data Engineering Engineering Student — Tunisia
+**Data Engineering Student — Tunisia**
 
 ---
 
