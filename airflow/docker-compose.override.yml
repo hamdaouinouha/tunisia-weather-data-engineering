@@ -1,0 +1,21 @@
+
+services:
+  scheduler:
+    volumes:
+      - ../ingestion:/usr/local/airflow/project/ingestion
+      - ../dbt/weather_dbt:/usr/local/airflow/project/dbt/weather_dbt
+
+  dag-processor:
+    volumes:
+      - ../ingestion:/usr/local/airflow/project/ingestion
+      - ../dbt/weather_dbt:/usr/local/airflow/project/dbt/weather_dbt
+
+  api-server:
+    volumes:
+      - ../ingestion:/usr/local/airflow/project/ingestion
+      - ../dbt/weather_dbt:/usr/local/airflow/project/dbt/weather_dbt
+
+  triggerer:
+    volumes:
+      - ../ingestion:/usr/local/airflow/project/ingestion
+      - ../dbt/weather_dbt:/usr/local/airflow/project/dbt/weather_dbt

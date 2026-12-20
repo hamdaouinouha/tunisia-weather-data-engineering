@@ -1,0 +1,36 @@
+﻿# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# dbt
+.dbt/
+target/
+
+# Airflow
+airflow/logs/
+logs/
+
+# Local data
+data/*
+!data/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+dbt/weather_dbt/profiles.yml
+
+# Local Airflow generated exports
+airflow/astro-compose-export.yaml
+airflow/astro-compose-export.backup.yaml

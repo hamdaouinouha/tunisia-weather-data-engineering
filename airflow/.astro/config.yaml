@@ -1,0 +1,6 @@
+postgres:
+    port: "13917"
+project:
+    name: tunisia-weather-airflow
+webserver:
+    port: "19111"

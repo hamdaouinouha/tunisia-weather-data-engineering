@@ -1,0 +1,23 @@
+
+version: 2
+
+models:
+  - name: stg_weather
+    description: "Données météorologiques nettoyées provenant de la source raw."
+
+    columns:
+      - name: city
+        data_tests:
+          - not_null
+
+      - name: weather_time
+        data_tests:
+          - not_null
+
+      - name: temperature
+        data_tests:
+          - not_null
+
+      - name: humidity
+        data_tests:
+          - not_null

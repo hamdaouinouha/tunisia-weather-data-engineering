@@ -1,0 +1,9 @@
+﻿version: 2
+
+sources:
+  - name: weather
+    description: "Données météorologiques brutes collectées depuis Open-Meteo."
+    schema: raw
+    tables:
+      - name: weather_current
+        description: "Données météo des villes tunisiennes."
