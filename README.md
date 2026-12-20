@@ -101,3 +101,13 @@ The project includes SQL tests to validate weather data quality and ensure data 
 ---
 
 *Developed for learning and portfolio purposes.*
+## Dashboard Screenshots
+
+### Overview
+![Overview Dashboard](dashboard/screenshots/overview.png)
+
+### Cities
+![Cities Dashboard](dashboard/screenshots/cities.png)
+
+### Trends
+![Trends Dashboard](dashboard/screenshots/trends.png)
